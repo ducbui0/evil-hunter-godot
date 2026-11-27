@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.json"
+type="SpineSkeletonFileResource"
+uid="uid://b6pnbkdn0hiwn"
+path="res://.godot/imported/mon_new_boss.spine-json-6780ef5eb4d2496e3f95ab37ef1b35b6.spjson"
+
+[deps]
+
+source_file="res://assets/spine/mon_new_boss/mon_new_boss.spine-json"
+dest_files=["res://.godot/imported/mon_new_boss.spine-json-6780ef5eb4d2496e3f95ab37ef1b35b6.spjson"]
+
+[params]
+

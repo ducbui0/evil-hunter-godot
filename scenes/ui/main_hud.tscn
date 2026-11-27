@@ -1,0 +1,3976 @@
+[gd_scene load_steps=134 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_setting.png" id="ext_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_man.png" id="ext_2"]
+[ext_resource type="FontFile" path="res://assets/fonts/Comfortaa-Bold.ttf" id="ext_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_00_more.png" id="ext_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_01_gold_24.png" id="ext_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_02_gem_24.png" id="ext_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_03_element_24.png" id="ext_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_04_book_24.png" id="ext_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/dg_dif_tab_line.png" id="ext_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/src_00001.png" id="ext_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/open_menu_top_bg_9.png" id="ext_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/open_menu_top_on_9.png" id="ext_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/open_menu_top_off_9.png" id="ext_13"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/collec_sub_menu_bg.png" id="ext_14"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/btn_exit.png" id="ext_15"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/popup_bg_9.png" id="ext_16"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/assign_ic.png" id="ext_17"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/setting_bg_9.png" id="ext_18"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_Storage_0.png" id="ext_19"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_Storage_1.png" id="ext_20"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_Storage_2.png" id="ext_21"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_Storage_3.png" id="ext_22"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/open_menu_shop_off_9.png" id="ext_23"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_Storage_4.png" id="ext_24"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/open_menu_bg_9.png" id="ext_25"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_0.png" id="ext_26"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_10.png" id="ext_27"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_11.png" id="ext_28"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_12.png" id="ext_29"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_13.png" id="ext_30"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_16.png" id="ext_31"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_14.png" id="ext_32"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_15.png" id="ext_33"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_17.png" id="ext_34"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_hunter_gear_search.png" id="ext_35"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_bg_9.png" id="ext_36"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_ic_01.png" id="ext_37"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_ic_02.png" id="ext_38"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_ic_03.png" id="ext_39"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_ic_04.png" id="ext_40"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/menu_ic_05.png" id="ext_41"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/pattern_bg_upchat_9.png" id="ext_42"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/pattern_bg_upname_9.png" id="ext_43"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/pattern_ic_01_1.png" id="ext_44"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/pattern_bg_dwchat_9.png" id="ext_45"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/pattern_bg_dwname_9.png" id="ext_46"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/command_info.png" id="ext_47"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/build_cancel.png" id="ext_48"]
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_1"]
+texture = ExtResource("ext_1")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_2"]
+texture = ExtResource("ext_1")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_3"]
+texture = ExtResource("ext_1")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_4"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_5"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_6"]
+texture = ExtResource("ext_15")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_7"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_8"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_9"]
+texture = ExtResource("ext_15")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_10"]
+texture = ExtResource("ext_12")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_11"]
+texture = ExtResource("ext_12")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_12"]
+texture = ExtResource("ext_12")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 12.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_13"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_14"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_15"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_16"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_17"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_18"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_19"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_20"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_21"]
+texture = ExtResource("ext_13")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 5.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_22"]
+texture = ExtResource("ext_23")
+texture_margin_left = 8.0
+texture_margin_top = 16.0
+texture_margin_right = 8.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_23"]
+texture = ExtResource("ext_23")
+texture_margin_left = 8.0
+texture_margin_top = 16.0
+texture_margin_right = 8.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_24"]
+texture = ExtResource("ext_23")
+texture_margin_left = 8.0
+texture_margin_top = 16.0
+texture_margin_right = 8.0
+texture_margin_bottom = 16.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_25"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_26"]
+texture = ExtResource("ext_15")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_27"]
+texture = ExtResource("ext_15")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_28"]
+texture = ExtResource("ext_26")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_29"]
+texture = ExtResource("ext_26")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_30"]
+texture = ExtResource("ext_26")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_31"]
+texture = ExtResource("ext_27")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_32"]
+texture = ExtResource("ext_27")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_33"]
+texture = ExtResource("ext_27")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_34"]
+texture = ExtResource("ext_28")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_35"]
+texture = ExtResource("ext_28")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_36"]
+texture = ExtResource("ext_28")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_37"]
+texture = ExtResource("ext_29")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_38"]
+texture = ExtResource("ext_29")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_39"]
+texture = ExtResource("ext_29")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_40"]
+texture = ExtResource("ext_30")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_41"]
+texture = ExtResource("ext_30")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_42"]
+texture = ExtResource("ext_30")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_43"]
+texture = ExtResource("ext_31")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_44"]
+texture = ExtResource("ext_31")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_45"]
+texture = ExtResource("ext_31")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_46"]
+texture = ExtResource("ext_32")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_47"]
+texture = ExtResource("ext_32")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_48"]
+texture = ExtResource("ext_32")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_49"]
+texture = ExtResource("ext_33")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_50"]
+texture = ExtResource("ext_33")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_51"]
+texture = ExtResource("ext_33")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_52"]
+texture = ExtResource("ext_34")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_53"]
+texture = ExtResource("ext_34")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_54"]
+texture = ExtResource("ext_34")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_55"]
+texture = ExtResource("ext_35")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_56"]
+texture = ExtResource("ext_35")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_57"]
+texture = ExtResource("ext_35")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_58"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_59"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_60"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_61"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_62"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_63"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_64"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_65"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_66"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_67"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_68"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_69"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_70"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_71"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_72"]
+texture = ExtResource("ext_36")
+texture_margin_left = 14.0
+texture_margin_top = 4.0
+texture_margin_right = 14.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_73"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_74"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_75"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_76"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_77"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_78"]
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty_79"]
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_80"]
+texture = ExtResource("ext_47")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_81"]
+texture = ExtResource("ext_47")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_82"]
+texture = ExtResource("ext_47")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_83"]
+texture = ExtResource("ext_48")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_84"]
+texture = ExtResource("ext_48")
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_85"]
+texture = ExtResource("ext_48")
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[node name="MainHUD" type="CanvasLayer"]
+layer = 10
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopUIBorder" type="Control" parent="Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="TopView" type="Control" parent="Root/TopUIBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -0.20
+offset_top = -0.32
+offset_right = 0.20
+offset_bottom = 79.68
+mouse_filter = 2
+
+[node name="Setting" type="Button" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -48.00
+offset_top = -36.00
+offset_right = -8.00
+offset_bottom = 4.00
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_1")
+theme_override_styles/hover = SubResource("sb_tex_2")
+theme_override_styles/pressed = SubResource("sb_tex_3")
+theme_override_styles/disabled = SubResource("sb_tex_3")
+
+[node name="Human" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -140.00
+offset_top = -31.00
+offset_right = -60.00
+offset_bottom = -1.00
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="Root/TopUIBorder/TopView/Human"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = 50.10
+offset_top = -22.50
+offset_right = 65.10
+offset_bottom = -7.50
+scale = Vector2(2.0000, 2.0000)
+pivot_offset = Vector2(0.00, 7.50)
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Root/TopUIBorder/TopView/Human"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = 0.80
+offset_top = -29.70
+offset_right = 30.80
+offset_bottom = 0.30
+mouse_filter = 2
+text = "1/6"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Resoure" type="VBoxContainer" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_right = 720.39
+offset_bottom = 60.00
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Money" type="Control" parent="Root/TopUIBorder/TopView/Resoure"]
+custom_minimum_size = Vector2(206.02, 29.45)
+mouse_filter = 2
+
+[node name="Value" type="Label" parent="Root/TopUIBorder/TopView/Resoure/Money"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 37.75
+offset_top = -9.81
+offset_right = 37.75
+offset_bottom = 9.81
+scale = Vector2(1.5000, 1.5000)
+mouse_filter = 2
+text = "100000000"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/Money/Value"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -16.00
+offset_top = -8.00
+offset_bottom = 8.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(16.00, 8.00)
+mouse_filter = 2
+texture = ExtResource("ext_4")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Icon" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/Money"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_top = -12.00
+offset_right = 24.00
+offset_bottom = 12.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(0.00, 12.00)
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="KC" type="Control" parent="Root/TopUIBorder/TopView/Resoure"]
+custom_minimum_size = Vector2(206.02, 29.45)
+mouse_filter = 2
+
+[node name="Value" type="Label" parent="Root/TopUIBorder/TopView/Resoure/KC"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 37.75
+offset_top = -9.81
+offset_right = 37.75
+offset_bottom = 9.81
+scale = Vector2(1.5000, 1.5000)
+mouse_filter = 2
+text = "100000000"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/KC/Value"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -16.00
+offset_top = -8.00
+offset_bottom = 8.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(16.00, 8.00)
+mouse_filter = 2
+texture = ExtResource("ext_4")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Icon" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/KC"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_top = -12.00
+offset_right = 24.00
+offset_bottom = 12.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(0.00, 12.00)
+mouse_filter = 2
+texture = ExtResource("ext_6")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Element" type="Control" parent="Root/TopUIBorder/TopView/Resoure"]
+custom_minimum_size = Vector2(206.02, 29.45)
+mouse_filter = 2
+
+[node name="Value" type="Label" parent="Root/TopUIBorder/TopView/Resoure/Element"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 37.75
+offset_top = -9.81
+offset_right = 37.75
+offset_bottom = 9.81
+scale = Vector2(1.5000, 1.5000)
+mouse_filter = 2
+text = "100/3000"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="Icon" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/Element"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_top = -12.00
+offset_right = 24.00
+offset_bottom = 12.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(0.00, 12.00)
+mouse_filter = 2
+texture = ExtResource("ext_7")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Book" type="Control" parent="Root/TopUIBorder/TopView/Resoure"]
+custom_minimum_size = Vector2(206.02, 29.45)
+mouse_filter = 2
+
+[node name="Value" type="Label" parent="Root/TopUIBorder/TopView/Resoure/Book"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 37.75
+offset_top = -9.81
+offset_right = 37.75
+offset_bottom = 9.81
+scale = Vector2(1.5000, 1.5000)
+mouse_filter = 2
+text = "1"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="Icon" type="TextureRect" parent="Root/TopUIBorder/TopView/Resoure/Book"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_top = -12.00
+offset_right = 24.00
+offset_bottom = 12.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(0.00, 12.00)
+mouse_filter = 2
+texture = ExtResource("ext_8")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="StageButton" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = -2.50
+offset_top = 18.00
+offset_right = 125.50
+offset_bottom = 150.00
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Control" parent="Root/TopUIBorder/TopView/StageButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = 28.20
+offset_right = 40.00
+offset_bottom = 48.20
+mouse_filter = 2
+
+[node name="StageButton_2" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 11.50
+offset_top = 29.00
+offset_right = 111.50
+offset_bottom = 51.00
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Control" parent="Root/TopUIBorder/TopView/StageButton_2"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+scale = Vector2(0.9000, 1.0000)
+mouse_filter = 2
+
+[node name="BoostBack" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 74.30
+offset_top = 86.30
+offset_right = 108.30
+offset_bottom = 105.30
+scale = Vector2(1.9000, 1.9000)
+pivot_offset = Vector2(17.00, 9.50)
+visible = false
+mouse_filter = 2
+
+[node name="SuperBoostText" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 10.20
+offset_top = 82.80
+offset_right = 55.20
+offset_bottom = 107.80
+visible = false
+mouse_filter = 2
+
+[node name="ChaosBoostText" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 10.20
+offset_top = 82.80
+offset_right = 55.20
+offset_bottom = 107.80
+visible = false
+mouse_filter = 2
+
+[node name="AbyssBoostText" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 10.20
+offset_top = 82.80
+offset_right = 55.20
+offset_bottom = 107.80
+visible = false
+mouse_filter = 2
+
+[node name="BoostText" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+offset_left = 60.80
+offset_top = 83.70
+offset_right = 105.80
+offset_bottom = 108.70
+visible = false
+mouse_filter = 2
+
+[node name="StatusBar" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = 365.00
+offset_bottom = 45.00
+rotation = 3.14159
+visible = false
+mouse_filter = 2
+
+[node name="Line" type="TextureRect" parent="Root/TopUIBorder/TopView/StatusBar"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -1.00
+offset_bottom = 1.00
+mouse_filter = 2
+texture = ExtResource("ext_9")
+expand_mode = 1
+stretch_mode = 0
+self_modulate = Color(1.0000, 1.0000, 1.0000, 0.2196)
+
+[node name="Border" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = 380.00
+offset_top = -32.50
+offset_right = -115.00
+offset_bottom = -2.50
+visible = false
+mouse_filter = 2
+
+[node name="Grid" type="Control" parent="Root/TopUIBorder/TopView/Border"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 174.98
+offset_top = -15.00
+offset_right = 174.98
+offset_bottom = 15.00
+mouse_filter = 2
+
+[node name="Premium" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="ColoPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="ExpGemPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="DungeonPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="InventoryPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="AdSkipPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="BattlePre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="HunterPre" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="GuildRankHighBuff" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="GuildRankLowBuff" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="GuildBuff" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventHalloween" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventChrithmas" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventGearQuality" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventItemDrop" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Newbie" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventGearUpgrade" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventSecret" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventRift" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="EventToken" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BoostMode" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="TormentBuff" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingMove" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 280.00
+offset_right = 310.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingAttack" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 280.00
+offset_right = 310.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingCriDem" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 280.00
+offset_right = 310.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingStatus" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 245.00
+offset_right = 275.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingHp" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 245.00
+offset_right = 275.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingArmor" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 245.00
+offset_right = 275.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingExp" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 210.00
+offset_right = 240.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingSoul" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 210.00
+offset_right = 240.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingTBook" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 210.00
+offset_right = 240.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingGold" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 175.00
+offset_right = 205.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingNStone" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 175.00
+offset_right = 205.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BuildingSStone" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 175.00
+offset_right = 205.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="BoxExp" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 140.00
+offset_right = 170.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="ScrollExp" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 140.00
+offset_right = 170.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="ScrollItem" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 105.00
+offset_right = 135.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="RiftNpc01" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="RiftNpc02" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="RiftNpc03" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="RiftNpc04" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet01" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 70.00
+offset_right = 100.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet02" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_left = 35.00
+offset_right = 65.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet03" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet04" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet05" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet06" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet07" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet08" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Pet09" type="Control" parent="Root/TopUIBorder/TopView/Border/Grid"]
+layout_mode = 1
+offset_right = 30.00
+offset_bottom = 30.00
+visible = false
+mouse_filter = 2
+
+[node name="Guild" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -141.00
+offset_top = 18.00
+offset_right = -81.00
+offset_bottom = 78.00
+visible = false
+mouse_filter = 2
+
+[node name="Post" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -206.00
+offset_top = 18.00
+offset_right = -146.00
+offset_bottom = 78.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="Root/TopUIBorder/TopView/Post"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -28.00
+offset_top = -28.00
+offset_right = -6.00
+offset_bottom = -6.00
+visible = false
+mouse_filter = 2
+
+[node name="Achieve" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -271.00
+offset_top = 18.00
+offset_right = -211.00
+offset_bottom = 78.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="Root/TopUIBorder/TopView/Achieve"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -28.00
+offset_top = -28.00
+offset_right = -6.00
+offset_bottom = -6.00
+visible = false
+mouse_filter = 2
+
+[node name="ItemCollection" type="Control" parent="Root/TopUIBorder/TopView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -336.00
+offset_top = 18.00
+offset_right = -276.00
+offset_bottom = 78.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="Root/TopUIBorder/TopView/ItemCollection"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -28.00
+offset_top = -28.00
+offset_right = -6.00
+offset_bottom = -6.00
+visible = false
+mouse_filter = 2
+
+[node name="item MS" type="Control" parent="Root/TopUIBorder"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -353.00
+offset_top = -501.04
+offset_right = -60.25
+offset_bottom = -454.60
+visible = false
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/TopUIBorder/item MS"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -141.60
+offset_top = -12.30
+offset_right = -117.60
+offset_bottom = 11.70
+mouse_filter = 2
+texture = ExtResource("ext_10")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text (TMP)" type="Label" parent="Root/TopUIBorder/item MS"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -22.60
+offset_top = -17.16
+offset_right = 98.40
+offset_bottom = 17.77
+mouse_filter = 2
+text = "Lisa đã nhận  6 bột mỳ "
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="BottomUIBorder" type="Control" parent="Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BuildView" type="Control" parent="Root/BottomUIBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -1280.00
+visible = false
+mouse_filter = 2
+
+[node name="TopBackground" type="NinePatchRect" parent="Root/BottomUIBorder/BuildView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 622.00
+offset_bottom = -600.00
+mouse_filter = 0
+texture = ExtResource("ext_11")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="Tab" type="HBoxContainer" parent="Root/BottomUIBorder/BuildView/TopBackground"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_top = -58.00
+offset_right = 720.00
+offset_bottom = 2.00
+mouse_filter = 2
+theme_override_constants/separation = 20
+
+[node name="Build" type="NinePatchRect" parent="Root/BottomUIBorder/BuildView/TopBackground/Tab"]
+custom_minimum_size = Vector2(160.00, 50.00)
+mouse_filter = 2
+texture = ExtResource("ext_12")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 12
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/BuildView/TopBackground/Tab/Build"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "Nhà cửa"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Deco" type="NinePatchRect" parent="Root/BottomUIBorder/BuildView/TopBackground/Tab"]
+custom_minimum_size = Vector2(160.00, 50.00)
+mouse_filter = 2
+texture = ExtResource("ext_13")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 5
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/BuildView/TopBackground/Tab/Deco"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "Deco"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="FocusTran02" type="TextureRect" parent="Root/BottomUIBorder/BuildView/TopBackground"]
+layout_mode = 1
+offset_left = 159.87
+offset_top = 53.03
+offset_right = 179.87
+offset_bottom = 58.03
+visible = false
+mouse_filter = 2
+texture = ExtResource("ext_9")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Background" type="Control" parent="Root/BottomUIBorder/BuildView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 680.00
+offset_bottom = -120.00
+mouse_filter = 2
+
+[node name="GameObject" type="NinePatchRect" parent="Root/BottomUIBorder/BuildView/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("ext_14")
+patch_margin_left = 9
+patch_margin_top = 9
+patch_margin_right = 9
+patch_margin_bottom = 9
+
+[node name="BackLeft" type="Control" parent="Root/BottomUIBorder/BuildView/Background/GameObject"]
+layout_mode = 1
+offset_right = 720.00
+offset_bottom = 480.00
+mouse_filter = 2
+
+[node name="BackRight" type="Control" parent="Root/BottomUIBorder/BuildView/Background/GameObject"]
+layout_mode = 1
+offset_left = 720.00
+offset_right = 1440.00
+offset_bottom = 480.00
+mouse_filter = 2
+
+[node name="BuildContent" type="Control" parent="Root/BottomUIBorder/BuildView"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+mouse_filter = 2
+
+[node name="BuildBorder" type="ScrollContainer" parent="Root/BottomUIBorder/BuildView/BuildContent"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -360.00
+offset_top = 40.00
+offset_right = 360.00
+offset_bottom = 520.00
+mouse_filter = 0
+clip_contents = true
+horizontal_scroll_mode = 0
+
+[node name="Grid" type="GridContainer" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder"]
+size_flags_horizontal = 3
+mouse_filter = 2
+columns = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_2" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_3" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_4" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_5" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_6" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="Node_7" type="Control" parent="Root/BottomUIBorder/BuildView/BuildContent/BuildBorder/Grid"]
+custom_minimum_size = Vector2(220.00, 220.00)
+mouse_filter = 2
+
+[node name="CloseButton" type="Control" parent="Root/BottomUIBorder/BuildView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -60.00
+offset_top = -18.00
+offset_bottom = 42.00
+mouse_filter = 2
+
+[node name="Icon" type="Button" parent="Root/BottomUIBorder/BuildView/CloseButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -22.99
+offset_top = -23.00
+offset_right = 23.01
+offset_bottom = 23.00
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_4")
+theme_override_styles/hover = SubResource("sb_tex_5")
+theme_override_styles/pressed = SubResource("sb_tex_6")
+theme_override_styles/disabled = SubResource("sb_tex_6")
+
+[node name="CharacterView" type="Control" parent="Root/BottomUIBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -1280.00
+visible = false
+mouse_filter = 2
+
+[node name="TopBackground" type="NinePatchRect" parent="Root/BottomUIBorder/CharacterView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 622.00
+offset_bottom = -600.00
+mouse_filter = 0
+texture = ExtResource("ext_11")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="TopMenuBorder" type="HBoxContainer" parent="Root/BottomUIBorder/CharacterView"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_bottom = 0.50000
+offset_left = 10.00
+offset_top = -11.50
+offset_right = 560.00
+offset_bottom = 33.50
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Batch" type="NinePatchRect" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder"]
+custom_minimum_size = Vector2(270.00, 45.00)
+size_flags_horizontal = 3
+mouse_filter = 2
+texture = ExtResource("ext_16")
+patch_margin_left = 26
+patch_margin_top = 52
+patch_margin_right = 26
+patch_margin_bottom = 52
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder/Batch"]
+layout_mode = 1
+offset_left = 20.00
+offset_top = 14.00
+offset_right = 37.00
+offset_bottom = 31.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(8.50, 8.50)
+mouse_filter = 2
+texture = ExtResource("ext_17")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder/Batch"]
+layout_mode = 1
+offset_left = 47.00
+offset_top = 11.33
+offset_right = 47.00
+offset_bottom = 33.67
+mouse_filter = 2
+text = "Bố trí bãi săn"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Batch (1)" type="NinePatchRect" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder"]
+custom_minimum_size = Vector2(270.00, 45.00)
+size_flags_horizontal = 3
+mouse_filter = 2
+texture = ExtResource("ext_16")
+patch_margin_left = 26
+patch_margin_top = 52
+patch_margin_right = 26
+patch_margin_bottom = 52
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder/Batch (1)"]
+layout_mode = 1
+offset_left = 20.00
+offset_top = 14.00
+offset_right = 37.00
+offset_bottom = 31.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(8.50, 8.50)
+mouse_filter = 2
+texture = ExtResource("ext_17")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/CharacterView/TopMenuBorder/Batch (1)"]
+layout_mode = 1
+offset_left = 47.00
+offset_top = 11.33
+offset_right = 47.00
+offset_bottom = 33.67
+mouse_filter = 2
+text = "Sắp xếp thợ săn"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="CloseButton" type="Control" parent="Root/BottomUIBorder/CharacterView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -59.98
+offset_top = -18.00
+offset_right = 0.02
+offset_bottom = 42.00
+mouse_filter = 2
+
+[node name="Icon" type="Button" parent="Root/BottomUIBorder/CharacterView/CloseButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -11.50
+offset_top = -11.50
+offset_right = 11.50
+offset_bottom = 11.50
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(11.50, 11.50)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_7")
+theme_override_styles/hover = SubResource("sb_tex_8")
+theme_override_styles/pressed = SubResource("sb_tex_9")
+theme_override_styles/disabled = SubResource("sb_tex_9")
+
+[node name="Background" type="TextureRect" parent="Root/BottomUIBorder/CharacterView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 680.00
+offset_bottom = -87.39
+mouse_filter = 2
+texture = ExtResource("ext_18")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="GameObject" type="Control" parent="Root/BottomUIBorder/CharacterView/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="BackLeft" type="Control" parent="Root/BottomUIBorder/CharacterView/Background/GameObject"]
+layout_mode = 1
+offset_right = 720.00
+offset_bottom = 480.00
+visible = false
+mouse_filter = 2
+
+[node name="BackRight" type="Control" parent="Root/BottomUIBorder/CharacterView/Background/GameObject"]
+layout_mode = 1
+offset_left = 720.00
+offset_right = 1440.00
+offset_bottom = 480.00
+visible = false
+mouse_filter = 2
+
+[node name="CharacterContent" type="Control" parent="Root/BottomUIBorder/CharacterView"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -50.00
+offset_top = -50.00
+offset_right = 50.00
+offset_bottom = 50.00
+mouse_filter = 2
+
+[node name="GridBorder" type="ScrollContainer" parent="Root/BottomUIBorder/CharacterView/CharacterContent"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -360.00
+offset_top = -10.00
+offset_right = 360.00
+offset_bottom = 497.09
+mouse_filter = 0
+clip_contents = true
+horizontal_scroll_mode = 0
+
+[node name="Grid" type="GridContainer" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder"]
+size_flags_horizontal = 3
+mouse_filter = 2
+columns = 4
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder/Grid"]
+custom_minimum_size = Vector2(172.00, 250.00)
+mouse_filter = 2
+
+[node name="Node_2" type="Control" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder/Grid"]
+custom_minimum_size = Vector2(172.00, 250.00)
+mouse_filter = 2
+
+[node name="Node_3" type="Control" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder/Grid"]
+custom_minimum_size = Vector2(172.00, 250.00)
+mouse_filter = 2
+
+[node name="Node_4" type="Control" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder/Grid"]
+custom_minimum_size = Vector2(172.00, 250.00)
+mouse_filter = 2
+
+[node name="Node_5" type="Control" parent="Root/BottomUIBorder/CharacterView/CharacterContent/GridBorder/Grid"]
+custom_minimum_size = Vector2(172.00, 250.00)
+mouse_filter = 2
+
+[node name="StorageView" type="Control" parent="Root/BottomUIBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -1280.00
+visible = false
+mouse_filter = 2
+
+[node name="TopBackground" type="NinePatchRect" parent="Root/BottomUIBorder/StorageView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 622.00
+offset_bottom = -600.00
+mouse_filter = 0
+texture = ExtResource("ext_11")
+patch_margin_left = 7
+patch_margin_top = 7
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="Tab" type="HBoxContainer" parent="Root/BottomUIBorder/StorageView/TopBackground"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -0.02
+offset_top = -2.00
+offset_right = 0.03
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Gear" type="Button" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab"]
+custom_minimum_size = Vector2(134.92, 50.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_10")
+theme_override_styles/hover = SubResource("sb_tex_11")
+theme_override_styles/pressed = SubResource("sb_tex_12")
+theme_override_styles/disabled = SubResource("sb_tex_12")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Gear"]
+layout_mode = 1
+offset_left = 10.00
+offset_top = 10.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_19")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Gear"]
+layout_mode = 1
+offset_left = 40.00
+offset_right = 134.92
+offset_bottom = 50.00
+mouse_filter = 2
+text = "Trang bị"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Etc" type="Button" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab"]
+custom_minimum_size = Vector2(50.00, 50.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_13")
+theme_override_styles/hover = SubResource("sb_tex_14")
+theme_override_styles/pressed = SubResource("sb_tex_15")
+theme_override_styles/disabled = SubResource("sb_tex_15")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Etc"]
+layout_mode = 1
+offset_left = 10.00
+offset_top = 10.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_20")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Etc"]
+layout_mode = 1
+offset_left = 40.00
+offset_top = 3.79
+offset_right = 135.49
+offset_bottom = 46.21
+visible = false
+mouse_filter = 2
+text = "Dược liệu"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Met" type="Button" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab"]
+custom_minimum_size = Vector2(50.00, 50.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_16")
+theme_override_styles/hover = SubResource("sb_tex_17")
+theme_override_styles/pressed = SubResource("sb_tex_18")
+theme_override_styles/disabled = SubResource("sb_tex_18")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Met"]
+layout_mode = 1
+offset_left = 10.00
+offset_top = 10.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_21")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Met"]
+layout_mode = 1
+offset_left = 40.00
+offset_top = 9.78
+offset_right = 138.66
+offset_bottom = 40.22
+visible = false
+mouse_filter = 2
+text = "Nguyên liệu"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Runes" type="Button" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab"]
+custom_minimum_size = Vector2(50.00, 50.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_19")
+theme_override_styles/hover = SubResource("sb_tex_20")
+theme_override_styles/pressed = SubResource("sb_tex_21")
+theme_override_styles/disabled = SubResource("sb_tex_21")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Runes"]
+layout_mode = 1
+offset_left = 10.00
+offset_top = 10.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_22")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Runes"]
+layout_mode = 1
+offset_left = 40.00
+offset_top = 9.02
+offset_right = 134.42
+offset_bottom = 40.98
+visible = false
+mouse_filter = 2
+text = "Đá cường hóa"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Special" type="Button" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab"]
+custom_minimum_size = Vector2(50.00, 50.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_22")
+theme_override_styles/hover = SubResource("sb_tex_23")
+theme_override_styles/pressed = SubResource("sb_tex_24")
+theme_override_styles/disabled = SubResource("sb_tex_24")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Special"]
+layout_mode = 1
+offset_left = 10.00
+offset_top = 10.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_24")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/TopBackground/Tab/Special"]
+layout_mode = 1
+offset_left = 30.00
+offset_top = 9.48
+offset_right = 134.85
+offset_bottom = 40.52
+visible = false
+mouse_filter = 2
+text = "Đặc biệt"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="CloseButton" type="Control" parent="Root/BottomUIBorder/StorageView"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_left = -59.98
+offset_top = -18.00
+offset_right = 0.02
+offset_bottom = 42.00
+mouse_filter = 2
+
+[node name="Icon" type="Button" parent="Root/BottomUIBorder/StorageView/CloseButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -22.99
+offset_top = -23.00
+offset_right = 23.01
+offset_bottom = 23.00
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_25")
+theme_override_styles/hover = SubResource("sb_tex_26")
+theme_override_styles/pressed = SubResource("sb_tex_27")
+theme_override_styles/disabled = SubResource("sb_tex_27")
+
+[node name="Background" type="Control" parent="Root/BottomUIBorder/StorageView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 680.00
+offset_bottom = -120.00
+mouse_filter = 2
+
+[node name="GameObject" type="NinePatchRect" parent="Root/BottomUIBorder/StorageView/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("ext_25")
+patch_margin_left = 9
+patch_margin_top = 9
+patch_margin_right = 9
+patch_margin_bottom = 9
+
+[node name="BackLeft" type="Control" parent="Root/BottomUIBorder/StorageView/Background/GameObject"]
+layout_mode = 1
+offset_right = 720.00
+offset_bottom = 480.00
+visible = false
+mouse_filter = 2
+
+[node name="BackRight" type="Control" parent="Root/BottomUIBorder/StorageView/Background/GameObject"]
+layout_mode = 1
+offset_left = 720.00
+offset_right = 1440.00
+offset_bottom = 480.00
+visible = false
+mouse_filter = 2
+
+[node name="NotItem" type="Label" parent="Root/BottomUIBorder/StorageView/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 60.00
+offset_top = 30.00
+offset_right = -60.00
+visible = false
+mouse_filter = 2
+text = "khong co gi o day"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Content" type="Control" parent="Root/BottomUIBorder/StorageView"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 680.00
+offset_bottom = -120.00
+mouse_filter = 2
+
+[node name="GearBorder" type="Control" parent="Root/BottomUIBorder/StorageView/Content"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="CntText" type="Control" parent="Root/BottomUIBorder/StorageView/Content/GearBorder"]
+layout_mode = 1
+offset_left = 20.00
+offset_top = 85.00
+offset_right = 140.00
+offset_bottom = 115.00
+visible = false
+mouse_filter = 2
+
+[node name="GearMenu" type="HBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/GearBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_bottom = 70.00
+mouse_filter = 2
+
+[node name="AllButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_28")
+theme_override_styles/hover = SubResource("sb_tex_29")
+theme_override_styles/pressed = SubResource("sb_tex_30")
+theme_override_styles/disabled = SubResource("sb_tex_30")
+
+[node name="WeaponButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_31")
+theme_override_styles/hover = SubResource("sb_tex_32")
+theme_override_styles/pressed = SubResource("sb_tex_33")
+theme_override_styles/disabled = SubResource("sb_tex_33")
+
+[node name="ArmorButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_34")
+theme_override_styles/hover = SubResource("sb_tex_35")
+theme_override_styles/pressed = SubResource("sb_tex_36")
+theme_override_styles/disabled = SubResource("sb_tex_36")
+
+[node name="GloveButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_37")
+theme_override_styles/hover = SubResource("sb_tex_38")
+theme_override_styles/pressed = SubResource("sb_tex_39")
+theme_override_styles/disabled = SubResource("sb_tex_39")
+
+[node name="BootsButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_40")
+theme_override_styles/hover = SubResource("sb_tex_41")
+theme_override_styles/pressed = SubResource("sb_tex_42")
+theme_override_styles/disabled = SubResource("sb_tex_42")
+
+[node name="HatButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_43")
+theme_override_styles/hover = SubResource("sb_tex_44")
+theme_override_styles/pressed = SubResource("sb_tex_45")
+theme_override_styles/disabled = SubResource("sb_tex_45")
+
+[node name="NeckButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_46")
+theme_override_styles/hover = SubResource("sb_tex_47")
+theme_override_styles/pressed = SubResource("sb_tex_48")
+theme_override_styles/disabled = SubResource("sb_tex_48")
+
+[node name="RingButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_49")
+theme_override_styles/hover = SubResource("sb_tex_50")
+theme_override_styles/pressed = SubResource("sb_tex_51")
+theme_override_styles/disabled = SubResource("sb_tex_51")
+
+[node name="BeltButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_52")
+theme_override_styles/hover = SubResource("sb_tex_53")
+theme_override_styles/pressed = SubResource("sb_tex_54")
+theme_override_styles/disabled = SubResource("sb_tex_54")
+
+[node name="SearchButton" type="Button" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/GearMenu"]
+custom_minimum_size = Vector2(56.00, 56.00)
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_55")
+theme_override_styles/hover = SubResource("sb_tex_56")
+theme_override_styles/pressed = SubResource("sb_tex_57")
+theme_override_styles/disabled = SubResource("sb_tex_57")
+
+[node name="TopMenu" type="HBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/GearBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_top = 70.00
+offset_bottom = 130.00
+mouse_filter = 2
+theme_override_constants/separation = 30
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu"]
+custom_minimum_size = Vector2(110.00, 50.00)
+mouse_filter = 2
+text = "Phân rã tất cả\ntrang bị"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.8500, 0.8500, 0.8500, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="ButtonBorder" type="HBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu"]
+custom_minimum_size = Vector2(492.32, 50.00)
+mouse_filter = 2
+theme_override_constants/separation = 20
+
+[node name="Button(UNIQ)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.9500, 0.9000, 0.2000, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(UNIQ)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(UNIQ)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "UNIQ"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.9500, 0.9000, 0.2000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button(L)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.8500, 0.1000, 0.8500, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(L)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(L)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "L"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.8500, 0.1000, 0.8500, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button(SSS)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.2000, 0.8500, 0.8500, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(SSS)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(SSS)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "SSS"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.2000, 0.8500, 0.8500, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button(SS)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.8500, 0.2000, 0.2000, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(SS)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button(SS)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "SS"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.8500, 0.2000, 0.2000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button (S)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.8500, 0.5500, 0.2000, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (S)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (S)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "S"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.8500, 0.5500, 0.2000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button (A)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.5500, 0.3000, 0.8500, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (A)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (A)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "A"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.5500, 0.3000, 0.8500, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Button (B)" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder"]
+custom_minimum_size = Vector2(54.00, 36.00)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+color = Color(0.2000, 0.4500, 0.8000, 1.0000)
+
+[node name="Background" type="ColorRect" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (B)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 1.00
+offset_top = 1.00
+offset_right = -1.00
+offset_bottom = -1.00
+mouse_filter = 0
+color = Color(0.0800, 0.0800, 0.0800, 0.9500)
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/TopMenu/ButtonBorder/Button (B)/Background"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+text = "B"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.2000, 0.4500, 0.8000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="ScrollView" type="ScrollContainer" parent="Root/BottomUIBorder/StorageView/Content/GearBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 130.00
+mouse_filter = 0
+clip_contents = true
+
+[node name="Grid" type="VBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/ScrollView"]
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/StorageView/Content/GearBorder/ScrollView/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="MetBorder" type="ScrollContainer" parent="Root/BottomUIBorder/StorageView/Content"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+clip_contents = true
+
+[node name="Grid" type="VBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/MetBorder"]
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/StorageView/Content/MetBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="EtcBorder" type="Control" parent="Root/BottomUIBorder/StorageView/Content"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="Grid" type="VBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/EtcBorder"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_right = 0.50000
+offset_left = -350.00
+offset_right = 350.00
+offset_bottom = 406.00
+mouse_filter = 2
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/StorageView/Content/EtcBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_2" type="Control" parent="Root/BottomUIBorder/StorageView/Content/EtcBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_3" type="Control" parent="Root/BottomUIBorder/StorageView/Content/EtcBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_4" type="Control" parent="Root/BottomUIBorder/StorageView/Content/EtcBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="SpecialBorder" type="Control" parent="Root/BottomUIBorder/StorageView/Content"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="Grid" type="VBoxContainer" parent="Root/BottomUIBorder/StorageView/Content/SpecialBorder"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_right = 0.50000
+offset_left = -350.00
+offset_right = 350.00
+offset_bottom = 400.00
+mouse_filter = 2
+
+[node name="Node" type="Control" parent="Root/BottomUIBorder/StorageView/Content/SpecialBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_2" type="Control" parent="Root/BottomUIBorder/StorageView/Content/SpecialBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_3" type="Control" parent="Root/BottomUIBorder/StorageView/Content/SpecialBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="Node_4" type="Control" parent="Root/BottomUIBorder/StorageView/Content/SpecialBorder/Grid"]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+
+[node name="RunesBorder" type="Control" parent="Root/BottomUIBorder/StorageView/Content"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="CntText" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder"]
+layout_mode = 1
+offset_left = 20.00
+offset_top = 15.00
+offset_right = 120.00
+offset_bottom = 45.00
+visible = false
+mouse_filter = 2
+
+[node name="TopMenu" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="Text (1)" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/TopMenu"]
+layout_mode = 1
+offset_left = 562.00
+offset_top = 15.00
+offset_right = 662.00
+offset_bottom = 45.00
+mouse_filter = 2
+
+[node name="SkillRuneButton" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/TopMenu"]
+layout_mode = 1
+offset_left = 670.00
+offset_top = 10.00
+offset_right = 770.00
+offset_bottom = 50.00
+mouse_filter = 2
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/TopMenu/SkillRuneButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="RuneButton" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/TopMenu"]
+layout_mode = 1
+offset_left = 778.00
+offset_top = 10.00
+offset_right = 878.00
+offset_bottom = 50.00
+mouse_filter = 2
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/TopMenu/RuneButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="RunesBorder" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 60.00
+mouse_filter = 2
+
+[node name="Grid" type="Control" parent="Root/BottomUIBorder/StorageView/Content/RunesBorder/RunesBorder"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_right = 0.50000
+offset_left = -350.00
+offset_right = 350.00
+mouse_filter = 2
+
+[node name="BottomView" type="HBoxContainer" parent="Root/BottomUIBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -120.01
+mouse_filter = 2
+alignment = 1
+
+[node name="BuildButton" type="Button" parent="Root/BottomUIBorder/BottomView"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_58")
+theme_override_styles/hover = SubResource("sb_tex_59")
+theme_override_styles/pressed = SubResource("sb_tex_60")
+theme_override_styles/disabled = SubResource("sb_tex_60")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/BottomView/BuildButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -39.92
+offset_right = 20.00
+offset_bottom = -0.08
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(20.00, 19.92)
+mouse_filter = 2
+texture = ExtResource("ext_37")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="Root/BottomUIBorder/BottomView/BuildButton"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -37.00
+offset_bottom = -12.00
+mouse_filter = 2
+text = "Construct"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Touch" type="Control" parent="Root/BottomUIBorder/BottomView/BuildButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/BottomUIBorder/BottomView/BuildButton/Touch"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="RaidButton" type="Button" parent="Root/BottomUIBorder/BottomView"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_61")
+theme_override_styles/hover = SubResource("sb_tex_62")
+theme_override_styles/pressed = SubResource("sb_tex_63")
+theme_override_styles/disabled = SubResource("sb_tex_63")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/BottomView/RaidButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -39.92
+offset_right = 20.00
+offset_bottom = -0.08
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(20.00, 19.92)
+mouse_filter = 2
+texture = ExtResource("ext_38")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/BottomView/RaidButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 10.00
+offset_top = 13.00
+offset_right = -10.00
+offset_bottom = -13.00
+visible = false
+mouse_filter = 2
+
+[node name="Touch" type="Control" parent="Root/BottomUIBorder/BottomView/RaidButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/BottomUIBorder/BottomView/RaidButton/Touch"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="Text_2" type="Label" parent="Root/BottomUIBorder/BottomView/RaidButton"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -37.00
+offset_bottom = -12.00
+mouse_filter = 2
+text = "Dungeon"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="CharacterButton" type="Button" parent="Root/BottomUIBorder/BottomView"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_64")
+theme_override_styles/hover = SubResource("sb_tex_65")
+theme_override_styles/pressed = SubResource("sb_tex_66")
+theme_override_styles/disabled = SubResource("sb_tex_66")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/BottomView/CharacterButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -39.46
+offset_right = 20.00
+offset_bottom = -0.54
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(20.00, 19.46)
+mouse_filter = 2
+texture = ExtResource("ext_39")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/BottomView/CharacterButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 10.00
+offset_top = 13.00
+offset_right = -10.00
+offset_bottom = -13.00
+visible = false
+mouse_filter = 2
+
+[node name="Text_2" type="Label" parent="Root/BottomUIBorder/BottomView/CharacterButton"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -37.00
+offset_bottom = -12.00
+mouse_filter = 2
+text = "Hunters"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="ArchiveButton" type="Button" parent="Root/BottomUIBorder/BottomView"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_67")
+theme_override_styles/hover = SubResource("sb_tex_68")
+theme_override_styles/pressed = SubResource("sb_tex_69")
+theme_override_styles/disabled = SubResource("sb_tex_69")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/BottomView/ArchiveButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -39.92
+offset_right = 20.00
+offset_bottom = -0.08
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(20.00, 19.92)
+mouse_filter = 2
+texture = ExtResource("ext_40")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/BottomView/ArchiveButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 10.00
+offset_top = 13.00
+offset_right = -10.00
+offset_bottom = -13.00
+visible = false
+mouse_filter = 2
+
+[node name="DropEffect" type="Control" parent="Root/BottomUIBorder/BottomView/ArchiveButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 2.00
+visible = false
+mouse_filter = 2
+
+[node name="Touch" type="Control" parent="Root/BottomUIBorder/BottomView/ArchiveButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/BottomUIBorder/BottomView/ArchiveButton/Touch"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="Text_2" type="Label" parent="Root/BottomUIBorder/BottomView/ArchiveButton"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -37.00
+offset_bottom = -12.00
+mouse_filter = 2
+text = "Town Storage"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="StoreButton" type="Button" parent="Root/BottomUIBorder/BottomView"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_70")
+theme_override_styles/hover = SubResource("sb_tex_71")
+theme_override_styles/pressed = SubResource("sb_tex_72")
+theme_override_styles/disabled = SubResource("sb_tex_72")
+
+[node name="Image" type="TextureRect" parent="Root/BottomUIBorder/BottomView/StoreButton"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -39.92
+offset_right = 20.00
+offset_bottom = -0.08
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(20.00, 19.92)
+mouse_filter = 2
+texture = ExtResource("ext_41")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Control" parent="Root/BottomUIBorder/BottomView/StoreButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 10.00
+offset_top = 13.00
+offset_right = -10.00
+offset_bottom = -13.00
+visible = false
+mouse_filter = 2
+
+[node name="Touch" type="Control" parent="Root/BottomUIBorder/BottomView/StoreButton"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/BottomUIBorder/BottomView/StoreButton/Touch"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="Text_2" type="Label" parent="Root/BottomUIBorder/BottomView/StoreButton"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -37.00
+offset_bottom = -12.00
+mouse_filter = 2
+text = "Shop"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="HunterPattern" type="Control" parent="Root"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 820.00
+offset_bottom = -120.00
+visible = false
+mouse_filter = 2
+
+[node name="BottomBorder" type="Control" parent="Root/HunterPattern"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="NPC" type="Control" parent="Root/HunterPattern/BottomBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 310.00
+offset_top = -195.00
+offset_right = -310.00
+offset_bottom = -95.00
+mouse_filter = 2
+
+[node name="Image" type="NinePatchRect" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -310.00
+offset_top = -157.00
+offset_right = 310.00
+offset_bottom = 23.00
+mouse_filter = 2
+texture = ExtResource("ext_42")
+patch_margin_left = 3
+patch_margin_top = 4
+patch_margin_right = 3
+patch_margin_bottom = 8
+
+[node name="Image_2" type="NinePatchRect" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+offset_left = -300.00
+offset_top = -174.00
+offset_right = -170.00
+offset_bottom = -140.00
+mouse_filter = 2
+texture = ExtResource("ext_43")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Image_2"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 2.00
+offset_bottom = -2.00
+mouse_filter = 2
+text = "abyx"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -160.00
+offset_top = -141.00
+offset_right = 250.00
+offset_bottom = -60.00
+mouse_filter = 2
+text = "asdasd"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="Grid" type="HBoxContainer" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -160.00
+offset_top = -53.00
+offset_right = 310.00
+offset_bottom = 7.00
+mouse_filter = 2
+theme_override_constants/separation = 15
+
+[node name="PatternList1" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList1"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList1"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList1"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList1"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_73")
+theme_override_styles/hover = SubResource("sb_empty_73")
+theme_override_styles/pressed = SubResource("sb_empty_73")
+
+[node name="PatternList2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList2"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList2"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList2"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList2"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_74")
+theme_override_styles/hover = SubResource("sb_empty_74")
+theme_override_styles/pressed = SubResource("sb_empty_74")
+
+[node name="PatternList3" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList3"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList3"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList3"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList3"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_75")
+theme_override_styles/hover = SubResource("sb_empty_75")
+theme_override_styles/pressed = SubResource("sb_empty_75")
+
+[node name="PatternList4" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList4"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList4"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList4"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList4"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_76")
+theme_override_styles/hover = SubResource("sb_empty_76")
+theme_override_styles/pressed = SubResource("sb_empty_76")
+
+[node name="PatternList5" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList5"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList5"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList5"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList5"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_77")
+theme_override_styles/hover = SubResource("sb_empty_77")
+theme_override_styles/pressed = SubResource("sb_empty_77")
+
+[node name="PatternList6" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+visible = false
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList6"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList6"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList6"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList6"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_78")
+theme_override_styles/hover = SubResource("sb_empty_78")
+theme_override_styles/pressed = SubResource("sb_empty_78")
+
+[node name="PatternList7" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid"]
+custom_minimum_size = Vector2(70.00, 60.00)
+visible = false
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList7"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.5000, 1.5000)
+pivot_offset = Vector2(13.00, 13.00)
+mouse_filter = 2
+texture = ExtResource("ext_44")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList7"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -13.00
+offset_top = -21.00
+offset_right = 13.00
+offset_bottom = 5.00
+scale = Vector2(1.8000, 1.8000)
+pivot_offset = Vector2(13.00, 13.00)
+visible = false
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList7"]
+layout_mode = 1
+anchor_top = 0.50000
+anchor_right = 1.00000
+anchor_bottom = 0.50000
+offset_top = 12.00
+offset_bottom = 38.00
+mouse_filter = 2
+text = "diem bao quan trang bi"
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="TouchArea" type="Button" parent="Root/HunterPattern/BottomBorder/NPC/Grid/PatternList7"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_empty_79")
+theme_override_styles/hover = SubResource("sb_empty_79")
+theme_override_styles/pressed = SubResource("sb_empty_79")
+
+[node name="GridTuto" type="Control" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -160.00
+offset_top = -53.00
+offset_right = 310.00
+offset_bottom = 7.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_right = 70.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (1)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_left = 75.00
+offset_right = 145.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (1)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (2)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_left = 150.00
+offset_right = 220.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (2)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (3)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_left = 225.00
+offset_right = 295.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (3)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (4)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_left = 300.00
+offset_right = 370.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (4)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (5)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_left = 375.00
+offset_right = 445.00
+offset_bottom = 60.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (5)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="tuto (6)" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto"]
+layout_mode = 1
+offset_top = 60.00
+offset_right = 70.00
+offset_bottom = 120.00
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/GridTuto/tuto (6)"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -15.00
+offset_top = -15.00
+offset_right = 15.00
+offset_bottom = 15.00
+visible = false
+mouse_filter = 2
+
+[node name="Chief" type="ColorRect" parent="Root/HunterPattern/BottomBorder/NPC"]
+layout_mode = 1
+offset_left = -300.00
+offset_top = -143.10
+offset_right = -170.00
+offset_bottom = 16.90
+mouse_filter = 0
+color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+
+[node name="BodyImage" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Chief"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 10.00
+offset_right = 20.00
+offset_bottom = 60.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+rotation = -3.14159
+visible = false
+mouse_filter = 2
+
+[node name="CostumeImage" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Chief"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 10.00
+offset_right = 20.00
+offset_bottom = 60.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+rotation = -3.14159
+visible = false
+mouse_filter = 2
+
+[node name="HeadImage" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Chief"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 10.00
+offset_right = 20.00
+offset_bottom = 60.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+rotation = -3.14159
+visible = false
+mouse_filter = 2
+
+[node name="LanternImage" type="Control" parent="Root/HunterPattern/BottomBorder/NPC/Chief"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 10.00
+offset_right = 20.00
+offset_bottom = 60.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+rotation = -3.14159
+visible = false
+mouse_filter = 2
+
+[node name="Hunter" type="Control" parent="Root/HunterPattern/BottomBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 310.00
+offset_top = -236.50
+offset_right = -310.00
+offset_bottom = -136.50
+mouse_filter = 2
+
+[node name="Image" type="NinePatchRect" parent="Root/HunterPattern/BottomBorder/Hunter"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = -310.00
+offset_top = -27.00
+offset_right = 310.00
+offset_bottom = 108.00
+mouse_filter = 2
+texture = ExtResource("ext_45")
+patch_margin_left = 3
+patch_margin_top = 4
+patch_margin_right = 3
+patch_margin_bottom = 8
+
+[node name="Image_2" type="NinePatchRect" parent="Root/HunterPattern/BottomBorder/Hunter"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = 170.00
+offset_top = 187.70
+offset_right = 300.00
+offset_bottom = 221.70
+mouse_filter = 2
+texture = ExtResource("ext_46")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/Hunter/Image_2"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 2.00
+offset_bottom = -2.00
+mouse_filter = 2
+text = ""
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="Mask" type="ColorRect" parent="Root/HunterPattern/BottomBorder/Hunter"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = 170.00
+offset_top = 73.00
+offset_right = 300.00
+offset_bottom = 187.70
+mouse_filter = 0
+color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+
+[node name="Wing" type="Control" parent="Root/HunterPattern/BottomBorder/Hunter/Mask"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 20.00
+offset_right = 20.00
+offset_bottom = 70.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+mouse_filter = 2
+
+[node name="Image" type="Control" parent="Root/HunterPattern/BottomBorder/Hunter/Mask"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 20.00
+offset_right = 20.00
+offset_bottom = 70.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+mouse_filter = 2
+
+[node name="CosMask" type="Control" parent="Root/HunterPattern/BottomBorder/Hunter/Mask"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 20.00
+offset_right = 20.00
+offset_bottom = 70.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+mouse_filter = 2
+
+[node name="Image" type="Control" parent="Root/HunterPattern/BottomBorder/Hunter/Mask/CosMask"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -25.00
+offset_right = 20.00
+offset_bottom = 25.00
+mouse_filter = 2
+
+[node name="Image_2" type="Control" parent="Root/HunterPattern/BottomBorder/Hunter/Mask"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = 20.00
+offset_right = 20.00
+offset_bottom = 70.00
+scale = Vector2(4.0000, 4.0000)
+pivot_offset = Vector2(20.00, 25.00)
+mouse_filter = 2
+
+[node name="Text" type="Label" parent="Root/HunterPattern/BottomBorder/Hunter"]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = -298.61
+offset_top = 87.92
+offset_right = 160.00
+offset_bottom = 187.70
+mouse_filter = 2
+text = ""
+theme_override_fonts/font = ExtResource("ext_3")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="Tip" type="Control" parent="Root/HunterPattern/BottomBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 200.00
+offset_top = -410.00
+offset_right = -10.00
+offset_bottom = -360.00
+visible = false
+mouse_filter = 2
+
+[node name="Image" type="Control" parent="Root/HunterPattern"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -75.00
+offset_top = -327.50
+offset_right = 75.00
+offset_bottom = -292.50
+scale = Vector2(2.0000, 2.0000)
+pivot_offset = Vector2(75.00, 17.50)
+mouse_filter = 2
+
+[node name="InfoButton" type="Button" parent="Root/HunterPattern/Image"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -41.00
+offset_top = -13.50
+offset_right = -4.00
+offset_bottom = 28.50
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_80")
+theme_override_styles/hover = SubResource("sb_tex_81")
+theme_override_styles/pressed = SubResource("sb_tex_82")
+theme_override_styles/disabled = SubResource("sb_tex_82")
+
+[node name="CancelButton" type="Button" parent="Root/HunterPattern/Image"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 4.00
+offset_top = -13.50
+offset_right = 41.00
+offset_bottom = 28.50
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_83")
+theme_override_styles/hover = SubResource("sb_tex_84")
+theme_override_styles/pressed = SubResource("sb_tex_85")
+theme_override_styles/disabled = SubResource("sb_tex_85")

@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.json"
+type="SpineSkeletonFileResource"
+uid="uid://3xjj33kj6442"
+path="res://.godot/imported/hunter.spine-json-9bc0f746d861c21f66d111797fddf617.spjson"
+
+[deps]
+
+source_file="res://assets/spine/hunter/hunter.spine-json"
+dest_files=["res://.godot/imported/hunter.spine-json-9bc0f746d861c21f66d111797fddf617.spjson"]
+
+[params]
+

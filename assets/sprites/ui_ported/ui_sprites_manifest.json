@@ -1,0 +1,1694 @@
+{
+  "top_ic_setting": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_setting.png",
+    "name": "top_ic_setting",
+    "w": 56,
+    "h": 56,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_man": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_man.png",
+    "name": "top_ic_man",
+    "w": 15,
+    "h": 15,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_00_more": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_00_more.png",
+    "name": "top_ic_00_more",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_01_gold_24": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_01_gold_24.png",
+    "name": "top_ic_01_gold_24",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_02_gem_24": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_02_gem_24.png",
+    "name": "top_ic_02_gem_24",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_03_element_24": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_03_element_24.png",
+    "name": "top_ic_03_element_24",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_04_book_24": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_04_book_24.png",
+    "name": "top_ic_04_book_24",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "dg_dif_tab_line": {
+    "res_path": "res://assets/sprites/ui_ported/dg_dif_tab_line.png",
+    "name": "dg_dif_tab_line",
+    "w": 26,
+    "h": 2,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "src_00001": {
+    "res_path": "res://assets/sprites/ui_ported/src_00001.png",
+    "name": "src_00001",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "open_menu_top_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_top_bg_9.png",
+    "name": "open_menu_top_bg_9",
+    "w": 20,
+    "h": 20,
+    "border": [
+      7,
+      7,
+      7,
+      7
+    ]
+  },
+  "open_menu_top_on_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_top_on_9.png",
+    "name": "open_menu_top_on_9",
+    "w": 40,
+    "h": 40,
+    "border": [
+      16,
+      12,
+      16,
+      16
+    ]
+  },
+  "open_menu_top_off_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_top_off_9.png",
+    "name": "open_menu_top_off_9",
+    "w": 40,
+    "h": 40,
+    "border": [
+      7,
+      5,
+      7,
+      7
+    ]
+  },
+  "collec_sub_menu_bg": {
+    "res_path": "res://assets/sprites/ui_ported/collec_sub_menu_bg.png",
+    "name": "collec_sub_menu_bg",
+    "w": 20,
+    "h": 20,
+    "border": [
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "btn_exit": {
+    "res_path": "res://assets/sprites/ui_ported/btn_exit.png",
+    "name": "btn_exit",
+    "w": 23,
+    "h": 23,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "popup_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/popup_bg_9.png",
+    "name": "popup_bg_9",
+    "w": 60,
+    "h": 120,
+    "border": [
+      26,
+      52,
+      26,
+      52
+    ]
+  },
+  "assign_ic": {
+    "res_path": "res://assets/sprites/ui_ported/assign_ic.png",
+    "name": "assign_ic",
+    "w": 17,
+    "h": 17,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "setting_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/setting_bg_9.png",
+    "name": "setting_bg_9",
+    "w": 20,
+    "h": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_Storage_0": {
+    "res_path": "res://assets/sprites/ui_ported/ic_Storage_0.png",
+    "name": "ic_Storage_0",
+    "w": 18,
+    "h": 18,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_Storage_1": {
+    "res_path": "res://assets/sprites/ui_ported/ic_Storage_1.png",
+    "name": "ic_Storage_1",
+    "w": 18,
+    "h": 18,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_Storage_2": {
+    "res_path": "res://assets/sprites/ui_ported/ic_Storage_2.png",
+    "name": "ic_Storage_2",
+    "w": 18,
+    "h": 18,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_Storage_3": {
+    "res_path": "res://assets/sprites/ui_ported/ic_Storage_3.png",
+    "name": "ic_Storage_3",
+    "w": 18,
+    "h": 18,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "open_menu_shop_off_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_shop_off_9.png",
+    "name": "open_menu_shop_off_9",
+    "w": 40,
+    "h": 40,
+    "border": [
+      8,
+      16,
+      8,
+      16
+    ]
+  },
+  "ic_Storage_4": {
+    "res_path": "res://assets/sprites/ui_ported/ic_Storage_4.png",
+    "name": "ic_Storage_4",
+    "w": 18,
+    "h": 18,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "open_menu_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_bg_9.png",
+    "name": "open_menu_bg_9",
+    "w": 20,
+    "h": 20,
+    "border": [
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "ic_hunter_gear_0": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_0.png",
+    "name": "ic_hunter_gear_0",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_10": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_10.png",
+    "name": "ic_hunter_gear_10",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_11": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_11.png",
+    "name": "ic_hunter_gear_11",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_12": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_12.png",
+    "name": "ic_hunter_gear_12",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_13": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_13.png",
+    "name": "ic_hunter_gear_13",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_16": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_16.png",
+    "name": "ic_hunter_gear_16",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_14": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_14.png",
+    "name": "ic_hunter_gear_14",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_15": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_15.png",
+    "name": "ic_hunter_gear_15",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_17": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_17.png",
+    "name": "ic_hunter_gear_17",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_search": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_search.png",
+    "name": "ic_hunter_gear_search",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "menu_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/menu_bg_9.png",
+    "name": "menu_bg_9",
+    "w": 60,
+    "h": 120,
+    "border": [
+      14,
+      4,
+      14,
+      4
+    ]
+  },
+  "menu_ic_01": {
+    "res_path": "res://assets/sprites/ui_ported/menu_ic_01.png",
+    "name": "menu_ic_01",
+    "w": 40,
+    "h": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "menu_ic_02": {
+    "res_path": "res://assets/sprites/ui_ported/menu_ic_02.png",
+    "name": "menu_ic_02",
+    "w": 40,
+    "h": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "menu_ic_03": {
+    "res_path": "res://assets/sprites/ui_ported/menu_ic_03.png",
+    "name": "menu_ic_03",
+    "w": 40,
+    "h": 39,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "menu_ic_04": {
+    "res_path": "res://assets/sprites/ui_ported/menu_ic_04.png",
+    "name": "menu_ic_04",
+    "w": 40,
+    "h": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "menu_ic_05": {
+    "res_path": "res://assets/sprites/ui_ported/menu_ic_05.png",
+    "name": "menu_ic_05",
+    "w": 40,
+    "h": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pattern_bg_upchat_9": {
+    "res_path": "res://assets/sprites/ui_ported/pattern_bg_upchat_9.png",
+    "name": "pattern_bg_upchat_9",
+    "w": 26,
+    "h": 26,
+    "border": [
+      3,
+      8,
+      3,
+      4
+    ]
+  },
+  "pattern_bg_upname_9": {
+    "res_path": "res://assets/sprites/ui_ported/pattern_bg_upname_9.png",
+    "name": "pattern_bg_upname_9",
+    "w": 40,
+    "h": 34,
+    "border": [
+      16,
+      16,
+      16,
+      16
+    ]
+  },
+  "pattern_ic_01_1": {
+    "res_path": "res://assets/sprites/ui_ported/pattern_ic_01_1.png",
+    "name": "pattern_ic_01_1",
+    "w": 26,
+    "h": 26,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pattern_bg_dwchat_9": {
+    "res_path": "res://assets/sprites/ui_ported/pattern_bg_dwchat_9.png",
+    "name": "pattern_bg_dwchat_9",
+    "w": 26,
+    "h": 26,
+    "border": [
+      3,
+      8,
+      3,
+      4
+    ]
+  },
+  "pattern_bg_dwname_9": {
+    "res_path": "res://assets/sprites/ui_ported/pattern_bg_dwname_9.png",
+    "name": "pattern_bg_dwname_9",
+    "w": 40,
+    "h": 34,
+    "border": [
+      16,
+      16,
+      16,
+      16
+    ]
+  },
+  "command_info": {
+    "res_path": "res://assets/sprites/ui_ported/command_info.png",
+    "name": "command_info",
+    "w": 37,
+    "h": 42,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "build_cancel": {
+    "res_path": "res://assets/sprites/ui_ported/build_cancel.png",
+    "name": "build_cancel",
+    "w": 37,
+    "h": 42,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "bd_a_003_0": {
+    "res_path": "res://assets/sprites/ui_ported/bd_a_003_0.png",
+    "name": "bd_a_003_0",
+    "w": 101,
+    "h": 87,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "wb_tab_line": {
+    "res_path": "res://assets/sprites/ui_ported/wb_tab_line.png",
+    "name": "wb_tab_line",
+    "w": 16,
+    "h": 2,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "top_ic_01_gold": {
+    "res_path": "res://assets/sprites/ui_ported/top_ic_01_gold.png",
+    "name": "top_ic_01_gold",
+    "w": 15,
+    "h": 15,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "btn_build_top_box_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_build_top_box_9.png",
+    "name": "btn_build_top_box_9",
+    "w": 120,
+    "h": 60,
+    "border": [
+      42,
+      12,
+      42,
+      37
+    ]
+  },
+  "btn_menu_gray_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_menu_gray_9.png",
+    "name": "btn_menu_gray_9",
+    "w": 28,
+    "h": 28,
+    "border": [
+      6,
+      10,
+      5,
+      6
+    ]
+  },
+  "list_area_line_9": {
+    "res_path": "res://assets/sprites/ui_ported/list_area_line_9.png",
+    "name": "list_area_line_9",
+    "w": 32,
+    "h": 32,
+    "border": [
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "box_menu_front_tran_9": {
+    "res_path": "res://assets/sprites/ui_ported/box_menu_front_tran_9.png",
+    "name": "box_menu_front_tran_9",
+    "w": 72,
+    "h": 72,
+    "border": [
+      8,
+      7,
+      8,
+      7
+    ]
+  },
+  "item_box_01": {
+    "res_path": "res://assets/sprites/ui_ported/item_box_01.png",
+    "name": "item_box_01",
+    "w": 32,
+    "h": 32,
+    "border": [
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "nf_dropbox_arrow": {
+    "res_path": "res://assets/sprites/ui_ported/nf_dropbox_arrow.png",
+    "name": "nf_dropbox_arrow",
+    "w": 20,
+    "h": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "dps_ranking_outline": {
+    "res_path": "res://assets/sprites/ui_ported/dps_ranking_outline.png",
+    "name": "dps_ranking_outline",
+    "w": 32,
+    "h": 32,
+    "border": [
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "guild_army_bg": {
+    "res_path": "res://assets/sprites/ui_ported/guild_army_bg.png",
+    "name": "guild_army_bg",
+    "w": 20,
+    "h": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "dg_dim_lock": {
+    "res_path": "res://assets/sprites/ui_ported/dg_dim_lock.png",
+    "name": "dg_dim_lock",
+    "w": 30,
+    "h": 38,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "adven_gold_collect_bg": {
+    "res_path": "res://assets/sprites/ui_ported/adven_gold_collect_bg.png",
+    "name": "adven_gold_collect_bg",
+    "w": 20,
+    "h": 20,
+    "border": [
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "btn_red_01_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_red_01_9.png",
+    "name": "btn_red_01_9",
+    "w": 56,
+    "h": 56,
+    "border": [
+      20,
+      21,
+      20,
+      21
+    ]
+  },
+  "btn_gray_01_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_gray_01_9.png",
+    "name": "btn_gray_01_9",
+    "w": 56,
+    "h": 56,
+    "border": [
+      20,
+      21,
+      20,
+      21
+    ]
+  },
+  "btn_org_01_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_org_01_9.png",
+    "name": "btn_org_01_9",
+    "w": 56,
+    "h": 56,
+    "border": [
+      27,
+      27,
+      27,
+      27
+    ]
+  },
+  "popup_top_line": {
+    "res_path": "res://assets/sprites/ui_ported/popup_top_line.png",
+    "name": "popup_top_line",
+    "w": 20,
+    "h": 2,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_btn_ic": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_btn_ic.png",
+    "name": "h_detail_btn_ic",
+    "w": 15,
+    "h": 15,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_lock": {
+    "res_path": "res://assets/sprites/ui_ported/ic_lock.png",
+    "name": "ic_lock",
+    "w": 10,
+    "h": 10,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_revive_on": {
+    "res_path": "res://assets/sprites/ui_ported/ic_revive_on.png",
+    "name": "ic_revive_on",
+    "w": 36,
+    "h": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "equip_gold_bg_9": {
+    "res_path": "res://assets/sprites/ui_ported/equip_gold_bg_9.png",
+    "name": "equip_gold_bg_9",
+    "w": 24,
+    "h": 24,
+    "border": [
+      6,
+      9,
+      7,
+      8
+    ]
+  },
+  "h_deteil_backimg_2": {
+    "res_path": "res://assets/sprites/ui_ported/h_deteil_backimg_2.png",
+    "name": "h_deteil_backimg_2",
+    "w": 148,
+    "h": 148,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tb_loot_pet_01": {
+    "res_path": "res://assets/sprites/ui_ported/tb_loot_pet_01.png",
+    "name": "tb_loot_pet_01",
+    "w": 18,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "tb_gold_pet_14": {
+    "res_path": "res://assets/sprites/ui_ported/tb_gold_pet_14.png",
+    "name": "tb_gold_pet_14",
+    "w": 21,
+    "h": 26,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ev_box_item_nor": {
+    "res_path": "res://assets/sprites/ui_ported/ev_box_item_nor.png",
+    "name": "ev_box_item_nor",
+    "w": 48,
+    "h": 48,
+    "border": [
+      23,
+      25,
+      23,
+      21
+    ]
+  },
+  "ic_hunter_gear_1": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_1.png",
+    "name": "ic_hunter_gear_1",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_5": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_5.png",
+    "name": "ic_hunter_gear_5",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_6": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_6.png",
+    "name": "ic_hunter_gear_6",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_7": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_7.png",
+    "name": "ic_hunter_gear_7",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_2": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_2.png",
+    "name": "ic_hunter_gear_2",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_3": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_3.png",
+    "name": "ic_hunter_gear_3",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_4": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_4.png",
+    "name": "ic_hunter_gear_4",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_hunter_gear_8": {
+    "res_path": "res://assets/sprites/ui_ported/ic_hunter_gear_8.png",
+    "name": "ic_hunter_gear_8",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ev_box_item_sel": {
+    "res_path": "res://assets/sprites/ui_ported/ev_box_item_sel.png",
+    "name": "ev_box_item_sel",
+    "w": 48,
+    "h": 48,
+    "border": [
+      23,
+      25,
+      23,
+      21
+    ]
+  },
+  "cos_dummy": {
+    "res_path": "res://assets/sprites/ui_ported/cos_dummy.png",
+    "name": "cos_dummy",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pet_dummy": {
+    "res_path": "res://assets/sprites/ui_ported/pet_dummy.png",
+    "name": "pet_dummy",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "hdetail_eye_on_ic": {
+    "res_path": "res://assets/sprites/ui_ported/hdetail_eye_on_ic.png",
+    "name": "hdetail_eye_on_ic",
+    "w": 10,
+    "h": 10,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "weapon_cos_dummy": {
+    "res_path": "res://assets/sprites/ui_ported/weapon_cos_dummy.png",
+    "name": "weapon_cos_dummy",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "wing_cos_dummy": {
+    "res_path": "res://assets/sprites/ui_ported/wing_cos_dummy.png",
+    "name": "wing_cos_dummy",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "seal_cos": {
+    "res_path": "res://assets/sprites/ui_ported/seal_cos.png",
+    "name": "seal_cos",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "gold_pet_dummy": {
+    "res_path": "res://assets/sprites/ui_ported/gold_pet_dummy.png",
+    "name": "gold_pet_dummy",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "daily_quest_gagebar_2": {
+    "res_path": "res://assets/sprites/ui_ported/daily_quest_gagebar_2.png",
+    "name": "daily_quest_gagebar_2",
+    "w": 166,
+    "h": 27,
+    "border": [
+      30,
+      0,
+      30,
+      0
+    ]
+  },
+  "new_gage_bar_3": {
+    "res_path": "res://assets/sprites/ui_ported/new_gage_bar_3.png",
+    "name": "new_gage_bar_3",
+    "w": 159,
+    "h": 30,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "dps_detail_icon_back": {
+    "res_path": "res://assets/sprites/ui_ported/dps_detail_icon_back.png",
+    "name": "dps_detail_icon_back",
+    "w": 24,
+    "h": 24,
+    "border": [
+      11,
+      11,
+      11,
+      11
+    ]
+  },
+  "cha_tab_on_9": {
+    "res_path": "res://assets/sprites/ui_ported/cha_tab_on_9.png",
+    "name": "cha_tab_on_9",
+    "w": 16,
+    "h": 16,
+    "border": [
+      4,
+      0,
+      4,
+      4
+    ]
+  },
+  "HD_tap_ic_5": {
+    "res_path": "res://assets/sprites/ui_ported/HD_tap_ic_5.png",
+    "name": "HD_tap_ic_5",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "cha_tab_off_9": {
+    "res_path": "res://assets/sprites/ui_ported/cha_tab_off_9.png",
+    "name": "cha_tab_off_9",
+    "w": 16,
+    "h": 16,
+    "border": [
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "HD_tap_ic_6": {
+    "res_path": "res://assets/sprites/ui_ported/HD_tap_ic_6.png",
+    "name": "HD_tap_ic_6",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "HD_tap_ic_7": {
+    "res_path": "res://assets/sprites/ui_ported/HD_tap_ic_7.png",
+    "name": "HD_tap_ic_7",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "HD_tap_ic_8": {
+    "res_path": "res://assets/sprites/ui_ported/HD_tap_ic_8.png",
+    "name": "HD_tap_ic_8",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "HD_tap_ic_9": {
+    "res_path": "res://assets/sprites/ui_ported/HD_tap_ic_9.png",
+    "name": "HD_tap_ic_9",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "cha_tab_line_9": {
+    "res_path": "res://assets/sprites/ui_ported/cha_tab_line_9.png",
+    "name": "cha_tab_line_9",
+    "w": 16,
+    "h": 2,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "hp_in": {
+    "res_path": "res://assets/sprites/ui_ported/hp_in.png",
+    "name": "hp_in",
+    "w": 18,
+    "h": 2,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "hp_bg": {
+    "res_path": "res://assets/sprites/ui_ported/hp_bg.png",
+    "name": "hp_bg",
+    "w": 20,
+    "h": 4,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "growth_top_line": {
+    "res_path": "res://assets/sprites/ui_ported/growth_top_line.png",
+    "name": "growth_top_line",
+    "w": 2,
+    "h": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_05": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_05.png",
+    "name": "h_detail_ic_05",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_06": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_06.png",
+    "name": "h_detail_ic_06",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_07": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_07.png",
+    "name": "h_detail_ic_07",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_08": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_08.png",
+    "name": "h_detail_ic_08",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_09": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_09.png",
+    "name": "h_detail_ic_09",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_01": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_01.png",
+    "name": "h_detail_ic_01",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_02": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_02.png",
+    "name": "h_detail_ic_02",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_03": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_03.png",
+    "name": "h_detail_ic_03",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_detail_ic_04": {
+    "res_path": "res://assets/sprites/ui_ported/h_detail_ic_04.png",
+    "name": "h_detail_ic_04",
+    "w": 11,
+    "h": 11,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "shop_pop_bg_top_9": {
+    "res_path": "res://assets/sprites/ui_ported/shop_pop_bg_top_9.png",
+    "name": "shop_pop_bg_top_9",
+    "w": 64,
+    "h": 76,
+    "border": [
+      31,
+      33,
+      31,
+      41
+    ]
+  },
+  "shop_pop_bg_bot_9": {
+    "res_path": "res://assets/sprites/ui_ported/shop_pop_bg_bot_9.png",
+    "name": "shop_pop_bg_bot_9",
+    "w": 64,
+    "h": 60,
+    "border": [
+      31,
+      41,
+      31,
+      17
+    ]
+  },
+  "wh_invite_bg": {
+    "res_path": "res://assets/sprites/ui_ported/wh_invite_bg.png",
+    "name": "wh_invite_bg",
+    "w": 20,
+    "h": 20,
+    "border": [
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "wh_invite_btn": {
+    "res_path": "res://assets/sprites/ui_ported/wh_invite_btn.png",
+    "name": "wh_invite_btn",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      11,
+      11,
+      11
+    ]
+  },
+  "wh_invite_1p_ic": {
+    "res_path": "res://assets/sprites/ui_ported/wh_invite_1p_ic.png",
+    "name": "wh_invite_1p_ic",
+    "w": 37,
+    "h": 38,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "wh_invite_11p_ic": {
+    "res_path": "res://assets/sprites/ui_ported/wh_invite_11p_ic.png",
+    "name": "wh_invite_11p_ic",
+    "w": 38,
+    "h": 38,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "btn_purple_01": {
+    "res_path": "res://assets/sprites/ui_ported/btn_purple_01.png",
+    "name": "btn_purple_01",
+    "w": 56,
+    "h": 56,
+    "border": [
+      27,
+      27,
+      27,
+      27
+    ]
+  },
+  "invite_scroll_0": {
+    "res_path": "res://assets/sprites/ui_ported/invite_scroll_0.png",
+    "name": "invite_scroll_0",
+    "w": 88,
+    "h": 72,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "btn_menu_green_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_menu_green_9.png",
+    "name": "btn_menu_green_9",
+    "w": 28,
+    "h": 28,
+    "border": [
+      13,
+      13,
+      13,
+      13
+    ]
+  },
+  "btn_menu_red_9": {
+    "res_path": "res://assets/sprites/ui_ported/btn_menu_red_9.png",
+    "name": "btn_menu_red_9",
+    "w": 28,
+    "h": 28,
+    "border": [
+      6,
+      10,
+      6,
+      6
+    ]
+  },
+  "toast_line": {
+    "res_path": "res://assets/sprites/ui_ported/toast_line.png",
+    "name": "toast_line",
+    "w": 220,
+    "h": 1,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "shop_pop_btn_9": {
+    "res_path": "res://assets/sprites/ui_ported/shop_pop_btn_9.png",
+    "name": "shop_pop_btn_9",
+    "w": 32,
+    "h": 32,
+    "border": [
+      10,
+      16,
+      10,
+      10
+    ]
+  },
+  "box_menu_back_9": {
+    "res_path": "res://assets/sprites/ui_ported/box_menu_back_9.png",
+    "name": "box_menu_back_9",
+    "w": 72,
+    "h": 72,
+    "border": [
+      10,
+      15,
+      7,
+      17
+    ]
+  },
+  "ui_circle": {
+    "res_path": "res://assets/sprites/ui_ported/ui_circle.png",
+    "name": "ui_circle",
+    "w": 70,
+    "h": 70,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "bd_a_008_0": {
+    "res_path": "res://assets/sprites/ui_ported/bd_a_008_0.png",
+    "name": "bd_a_008_0",
+    "w": 100,
+    "h": 112,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "src_00013": {
+    "res_path": "res://assets/sprites/ui_ported/src_00013.png",
+    "name": "src_00013",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_build_lock": {
+    "res_path": "res://assets/sprites/ui_ported/ic_build_lock.png",
+    "name": "ic_build_lock",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "btn_menu_info": {
+    "res_path": "res://assets/sprites/ui_ported/btn_menu_info.png",
+    "name": "btn_menu_info",
+    "w": 28,
+    "h": 28,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h_list_b01_normal": {
+    "res_path": "res://assets/sprites/ui_ported/h_list_b01_normal.png",
+    "name": "h_list_b01_normal",
+    "w": 168,
+    "h": 246,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "src_00026": {
+    "res_path": "res://assets/sprites/ui_ported/src_00026.png",
+    "name": "src_00026",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_item_new": {
+    "res_path": "res://assets/sprites/ui_ported/ic_item_new.png",
+    "name": "ic_item_new",
+    "w": 16,
+    "h": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "item_grade_02": {
+    "res_path": "res://assets/sprites/ui_ported/item_grade_02.png",
+    "name": "item_grade_02",
+    "w": 52,
+    "h": 52,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "h1_a_01_2": {
+    "res_path": "res://assets/sprites/ui_ported/h1_a_01_2.png",
+    "name": "h1_a_01_2",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ic_star": {
+    "res_path": "res://assets/sprites/ui_ported/ic_star.png",
+    "name": "ic_star",
+    "w": 10,
+    "h": 10,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "potion_b_01": {
+    "res_path": "res://assets/sprites/ui_ported/potion_b_01.png",
+    "name": "potion_b_01",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "box_special_item": {
+    "res_path": "res://assets/sprites/ui_ported/box_special_item.png",
+    "name": "box_special_item",
+    "w": 20,
+    "h": 20,
+    "border": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "shop_product_51": {
+    "res_path": "res://assets/sprites/ui_ported/shop_product_51.png",
+    "name": "shop_product_51",
+    "w": 92,
+    "h": 92,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "src_00033": {
+    "res_path": "res://assets/sprites/ui_ported/src_00033.png",
+    "name": "src_00033",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "potion_a_01": {
+    "res_path": "res://assets/sprites/ui_ported/potion_a_01.png",
+    "name": "potion_a_01",
+    "w": 24,
+    "h": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "open_menu_shop_on_9": {
+    "res_path": "res://assets/sprites/ui_ported/open_menu_shop_on_9.png",
+    "name": "open_menu_shop_on_9",
+    "w": 40,
+    "h": 40,
+    "border": [
+      16,
+      15,
+      16,
+      19
+    ]
+  }
+}

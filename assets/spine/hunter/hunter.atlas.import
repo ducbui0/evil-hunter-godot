@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://d26638h2wak7p"
+path="res://.godot/imported/hunter.atlas-b34dbf744b344024fbc4bcb2401ce68a.spatlas"
+
+[deps]
+
+source_file="res://assets/spine/hunter/hunter.atlas"
+dest_files=["res://.godot/imported/hunter.atlas-b34dbf744b344024fbc4bcb2401ce68a.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

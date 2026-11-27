@@ -1,0 +1,159 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/h_list_b01_normal.png" id="ext_1"]
+[ext_resource type="FontFile" path="res://assets/fonts/Comfortaa-Bold.ttf" id="ext_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/box_menu_front_tran_9.png" id="ext_3"]
+
+[node name="InvateHunterList" type="Control"]
+custom_minimum_size = Vector2(200.00, 250.00)
+offset_right = 200.00
+offset_bottom = 250.00
+mouse_filter = 2
+
+[node name="Border" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("ext_1")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Circle" type="Control" parent="Border"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+
+[node name="Image" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = 30.00
+offset_bottom = 90.00
+scale = Vector2(3.0000, 3.0000)
+mouse_filter = 2
+
+[node name="CharacterWingImage" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -16.50
+offset_right = 20.00
+offset_bottom = 33.50
+scale = Vector2(3.0000, 3.0000)
+pivot_offset = Vector2(20.00, 25.00)
+visible = false
+mouse_filter = 2
+
+[node name="CharacterBodyImage" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -16.50
+offset_right = 20.00
+offset_bottom = 33.50
+scale = Vector2(3.0000, 3.0000)
+pivot_offset = Vector2(20.00, 25.00)
+visible = false
+mouse_filter = 2
+
+[node name="CharacterCostumeImage" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -16.50
+offset_right = 20.00
+offset_bottom = 33.50
+scale = Vector2(3.0000, 3.0000)
+pivot_offset = Vector2(20.00, 25.00)
+visible = false
+mouse_filter = 2
+
+[node name="CharacterHatImage" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -20.00
+offset_top = -16.50
+offset_right = 20.00
+offset_bottom = 33.50
+scale = Vector2(3.0000, 3.0000)
+pivot_offset = Vector2(20.00, 25.00)
+visible = false
+mouse_filter = 2
+
+[node name="Job" type="Label" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = 10.00
+offset_top = 16.90
+offset_right = -10.00
+offset_bottom = 36.90
+mouse_filter = 2
+text = "Xạ thủ"
+theme_override_fonts/font = ExtResource("ext_2")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Name" type="Label" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+offset_left = 10.00
+offset_top = 41.00
+offset_right = -10.00
+offset_bottom = 71.00
+mouse_filter = 2
+text = "Name"
+theme_override_fonts/font = ExtResource("ext_2")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Rank" type="Label" parent="."]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_top = -45.00
+mouse_filter = 2
+text = "HEROIC"
+theme_override_fonts/font = ExtResource("ext_2")
+theme_override_font_sizes/font_size = 33
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="Image (1)" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("ext_3")
+patch_margin_left = 8
+patch_margin_top = 7
+patch_margin_right = 8
+patch_margin_bottom = 7

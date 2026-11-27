@@ -1,0 +1,1663 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/box_menu_back_9.png" id="ext_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/item_grade_02.png" id="ext_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/h1_a_01_2.png" id="ext_3"]
+[ext_resource type="FontFile" path="res://assets/fonts/Comfortaa-Bold.ttf" id="ext_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_star.png" id="ext_5"]
+
+[node name="StorageGearRowList" type="HBoxContainer"]
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="StorageGearList" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (1)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (1)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (1)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (1)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (1)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (1)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (1)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (1)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (1)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (1)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (1)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (1)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (1)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (1)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (1)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (1)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (1)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (1)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (1)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (2)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (2)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (2)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (2)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (2)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (2)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (2)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (2)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (2)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (2)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (2)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (2)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (2)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (2)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (2)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (2)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (2)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (2)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (2)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (3)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (3)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (3)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (3)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (3)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (3)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (3)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (3)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (3)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (3)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (3)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (3)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (3)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (3)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (3)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (3)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (3)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (3)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (3)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (4)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (4)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (4)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (4)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (4)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (4)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (4)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (4)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (4)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (4)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (4)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (4)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (4)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (4)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (4)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (4)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (4)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (4)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (4)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (5)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (5)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (5)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (5)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (5)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (5)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (5)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (5)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (5)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (5)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (5)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (5)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (5)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (5)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (5)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (5)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (5)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (5)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (5)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2
+
+[node name="StorageGearList (6)" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(100.00, 100.00)
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="IconBackground" type="TextureRect" parent="StorageGearList (6)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -45.50
+offset_top = -45.50
+offset_right = 45.50
+offset_bottom = 45.50
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Item" type="TextureRect" parent="StorageGearList (6)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -40.00
+offset_right = 40.00
+offset_bottom = 40.00
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Level" type="Control" parent="StorageGearList (6)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 39.00
+offset_bottom = 28.00
+visible = false
+mouse_filter = 2
+
+[node name="LevelImg" type="Control" parent="StorageGearList (6)"]
+layout_mode = 1
+offset_left = 9.00
+offset_top = 6.00
+offset_right = 29.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="TopRightBorder" type="Control" parent="StorageGearList (6)"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -26.00
+offset_top = 6.00
+offset_right = -6.00
+offset_bottom = 26.00
+visible = false
+mouse_filter = 2
+
+[node name="New" type="Control" parent="StorageGearList (6)/TopRightBorder"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = -36.00
+offset_top = 20.00
+offset_right = -20.00
+offset_bottom = 36.00
+mouse_filter = 2
+
+[node name="Lock" type="Control" parent="StorageGearList (6)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -9.00
+offset_bottom = 11.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(9.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune" type="Control" parent="StorageGearList (6)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Rune (1)" type="Control" parent="StorageGearList (6)/TopRightBorder"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_bottom = 12.00
+scale = Vector2(1.6000, 1.6000)
+pivot_offset = Vector2(12.00, 0.00)
+mouse_filter = 2
+
+[node name="Enable" type="Label" parent="StorageGearList (6)"]
+layout_mode = 1
+offset_left = 5.00
+offset_top = 5.00
+offset_right = 70.00
+offset_bottom = 20.88
+mouse_filter = 2
+text = "Đang hiển thị "
+theme_override_fonts/font = ExtResource("ext_4")
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="StarGroup" type="Control" parent="StorageGearList (6)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="Star" type="TextureRect" parent="StorageGearList (6)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -39.50
+offset_top = -7.50
+offset_right = -24.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_2" type="TextureRect" parent="StorageGearList (6)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -23.50
+offset_top = -7.50
+offset_right = -8.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_3" type="TextureRect" parent="StorageGearList (6)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -7.50
+offset_top = -7.50
+offset_right = 7.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_4" type="TextureRect" parent="StorageGearList (6)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 8.50
+offset_top = -7.50
+offset_right = 23.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Star_5" type="TextureRect" parent="StorageGearList (6)/StarGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = 24.50
+offset_top = -7.50
+offset_right = 39.50
+offset_bottom = 7.50
+mouse_filter = 2
+texture = ExtResource("ext_5")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PotentialGroup" type="Control" parent="StorageGearList (6)"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -10.00
+offset_top = -26.00
+offset_right = 10.00
+offset_bottom = -6.00
+mouse_filter = 2
+
+[node name="PotentialImg" type="Control" parent="StorageGearList (6)/PotentialGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -40.00
+offset_top = -11.20
+offset_right = 40.00
+offset_bottom = 11.20
+mouse_filter = 2

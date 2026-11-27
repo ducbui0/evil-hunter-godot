@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.json"
+type="SpineSkeletonFileResource"
+uid="uid://vjqld2drli6s"
+path="res://.godot/imported/mon_b_01.spine-json-3666037a4886c669486f151edbf80be7.spjson"
+
+[deps]
+
+source_file="res://assets/spine/mon_b_01/mon_b_01.spine-json"
+dest_files=["res://.godot/imported/mon_b_01.spine-json-3666037a4886c669486f151edbf80be7.spjson"]
+
+[params]
+

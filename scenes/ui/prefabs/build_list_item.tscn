@@ -1,0 +1,336 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/box_menu_back_9.png" id="ext_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ui_circle.png" id="ext_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/bd_a_008_0.png" id="ext_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/top_ic_01_gold_24.png" id="ext_4"]
+[ext_resource type="FontFile" path="res://assets/fonts/Comfortaa-Bold.ttf" id="ext_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/src_00013.png" id="ext_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/btn_menu_red_9.png" id="ext_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/ic_build_lock.png" id="ext_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_ported/btn_menu_info.png" id="ext_9"]
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_1"]
+texture = ExtResource("ext_7")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_2"]
+texture = ExtResource("ext_7")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="sb_tex_3"]
+texture = ExtResource("ext_7")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 10.0
+modulate_color = Color(0.8200, 0.8200, 0.8200, 1.0000)
+
+[node name="BuildList" type="NinePatchRect"]
+custom_minimum_size = Vector2(230.00, 260.00)
+offset_right = 230.00
+offset_bottom = 260.00
+mouse_filter = 2
+texture = ExtResource("ext_1")
+patch_margin_left = 10
+patch_margin_top = 17
+patch_margin_right = 7
+patch_margin_bottom = 15
+
+[node name="DetailGroup" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 65.00
+offset_top = 80.00
+offset_right = -65.00
+offset_bottom = -80.00
+mouse_filter = 2
+
+[node name="ImgClrcle" type="TextureRect" parent="DetailGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -100.00
+offset_top = -124.00
+offset_right = 100.00
+offset_bottom = 76.00
+mouse_filter = 2
+texture = ExtResource("ext_2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="ImgBuilding" type="TextureRect" parent="DetailGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -49.95
+offset_top = -79.97
+offset_right = 49.95
+offset_bottom = 31.97
+mouse_filter = 2
+texture = ExtResource("ext_3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="BuildGroup" type="HBoxContainer" parent="DetailGroup"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -36.70
+offset_top = 8.60
+offset_right = -36.70
+offset_bottom = 33.60
+mouse_filter = 2
+theme_override_constants/separation = 40
+
+[node name="GoldGroup" type="Control" parent="DetailGroup/BuildGroup"]
+custom_minimum_size = Vector2(50.00, 0.00)
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="DetailGroup/BuildGroup/GoldGroup"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_top = -12.00
+offset_right = 12.00
+offset_bottom = 12.00
+mouse_filter = 2
+texture = ExtResource("ext_4")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Count" type="Label" parent="DetailGroup/BuildGroup/GoldGroup"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = 29.00
+offset_top = -27.30
+offset_right = 29.00
+offset_bottom = -27.30
+mouse_filter = 2
+text = "123"
+theme_override_fonts/font = ExtResource("ext_5")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="MetGroup" type="Control" parent="DetailGroup/BuildGroup"]
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="DetailGroup/BuildGroup/MetGroup"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = -12.00
+offset_top = -12.00
+offset_right = 12.00
+offset_bottom = 12.00
+mouse_filter = 2
+texture = ExtResource("ext_6")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Count" type="Label" parent="DetailGroup/BuildGroup/MetGroup"]
+layout_mode = 1
+anchor_top = 1.00000
+anchor_bottom = 1.00000
+offset_left = 55.10
+offset_top = -10.10
+offset_right = 55.10
+offset_bottom = -10.10
+mouse_filter = 2
+text = "16"
+theme_override_fonts/font = ExtResource("ext_5")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 0
+clip_text = false
+
+[node name="TownHallGroup" type="Control" parent="DetailGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -10.00
+offset_top = 32.70
+offset_right = 10.00
+offset_bottom = 52.70
+visible = false
+mouse_filter = 2
+
+[node name="NeedBuild" type="Control" parent="DetailGroup/TownHallGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -105.00
+offset_top = 6.30
+offset_right = 105.00
+offset_bottom = 26.30
+mouse_filter = 2
+
+[node name="BtnBuild" type="Button" parent="DetailGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 1.00000
+anchor_right = 0.50000
+anchor_bottom = 1.00000
+offset_left = -105.00
+offset_top = 21.00
+offset_right = 105.00
+offset_bottom = 73.00
+mouse_filter = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("sb_tex_1")
+theme_override_styles/hover = SubResource("sb_tex_2")
+theme_override_styles/pressed = SubResource("sb_tex_3")
+theme_override_styles/disabled = SubResource("sb_tex_3")
+
+[node name="Lock" type="TextureRect" parent="DetailGroup/BtnBuild"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -14.00
+offset_top = -16.00
+offset_right = 14.00
+offset_bottom = 12.00
+visible = false
+mouse_filter = 2
+texture = ExtResource("ext_8")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="Label" parent="DetailGroup/BtnBuild"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 10.00
+offset_top = 5.00
+offset_right = -10.00
+offset_bottom = -6.00
+mouse_filter = 2
+text = "Tài nguyên không đủ "
+theme_override_fonts/font = ExtResource("ext_5")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = false
+
+[node name="BtnInfo" type="TextureRect" parent="DetailGroup"]
+layout_mode = 1
+anchor_left = 1.00000
+anchor_right = 1.00000
+offset_left = 25.00
+offset_top = -67.50
+offset_right = 53.00
+offset_bottom = -39.50
+mouse_filter = 2
+texture = ExtResource("ext_9")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="TextBorder" type="Control" parent="."]
+layout_mode = 1
+offset_left = 9.20
+offset_top = 7.50
+offset_right = 179.20
+offset_bottom = 36.63
+mouse_filter = 2
+
+[node name="TxtTitle" type="Label" parent="TextBorder"]
+layout_mode = 1
+offset_right = 170.00
+mouse_filter = 2
+text = "Tên công trình"
+theme_override_fonts/font = ExtResource("ext_5")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1.0000, 1.0000, 1.0000, 1.0000)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 2
+horizontal_alignment = 0
+vertical_alignment = 1
+clip_text = false
+
+[node name="DescGroup" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+offset_left = 4.00
+offset_top = 4.00
+offset_right = -4.00
+offset_bottom = -4.00
+visible = false
+mouse_filter = 2
+
+[node name="Desc" type="Control" parent="DescGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_right = 0.50000
+offset_left = -105.00
+offset_top = 10.00
+offset_right = 105.00
+offset_bottom = 190.00
+mouse_filter = 2
+
+[node name="Close" type="Control" parent="DescGroup"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -105.00
+offset_top = 73.20
+offset_right = 105.00
+offset_bottom = 125.20
+mouse_filter = 2
+
+[node name="NeedBuild" type="Control" parent="DescGroup/Close"]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.50000
+anchor_right = 0.50000
+anchor_bottom = 0.50000
+offset_left = -80.00
+offset_top = -15.16
+offset_right = 80.00
+offset_bottom = 14.84
+mouse_filter = 2
+
+[node name="Tutorial" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+visible = false
+mouse_filter = 2
+
+[node name="boxImg" type="Control" parent="Tutorial"]
+layout_mode = 1
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2

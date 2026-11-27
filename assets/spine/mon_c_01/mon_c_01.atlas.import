@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://d2fb7k1wiab1a"
+path="res://.godot/imported/mon_c_01.atlas-47e14ffa71ce822b47bc3b1087130077.spatlas"
+
+[deps]
+
+source_file="res://assets/spine/mon_c_01/mon_c_01.atlas"
+dest_files=["res://.godot/imported/mon_c_01.atlas-47e14ffa71ce822b47bc3b1087130077.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

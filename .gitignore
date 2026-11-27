@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+*.tmp
+*.bak
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Godot Mono / C# (if ever used)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exported builds
+builds/
+export/

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://u16i30kjfnr6"
+path="res://.godot/imported/Chief.atlas-10a1960a7ae47ebf672139d606055341.spatlas"
+
+[deps]
+
+source_file="res://assets/spine/Chief/Chief.atlas"
+dest_files=["res://.godot/imported/Chief.atlas-10a1960a7ae47ebf672139d606055341.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

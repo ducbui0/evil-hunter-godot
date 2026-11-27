@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://sfwwtg556j3u"
+path="res://.godot/imported/mon_new_boss.atlas-7b9c944b354c7360a26eac285781709f.spatlas"
+
+[deps]
+
+source_file="res://assets/spine/mon_new_boss/mon_new_boss.atlas"
+dest_files=["res://.godot/imported/mon_new_boss.atlas-7b9c944b354c7360a26eac285781709f.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"
